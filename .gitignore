@@ -1,0 +1,5 @@
+./seo-fe/node_modules
+./seo-be/node_modules
+
+./seo-fe/.env.*
+./seo-be/.env.*
